@@ -1,0 +1,2 @@
+SecureWatch Sample File: modified.txt
+Edit and save this file after creating the baseline to observe MODIFIED.

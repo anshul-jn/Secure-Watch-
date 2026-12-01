@@ -1,0 +1,2 @@
+SecureWatch Sample File: unchanged.txt
+Leave this file untouched after creating the baseline to observe UNCHANGED.

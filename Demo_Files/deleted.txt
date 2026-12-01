@@ -1,0 +1,2 @@
+SecureWatch Sample File: deleted.txt
+Delete this file after creating the baseline to observe DELETED.

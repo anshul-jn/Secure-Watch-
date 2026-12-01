@@ -1,0 +1,17 @@
+# ==============================================================================
+# SecureWatch – SHA-512 Based File Integrity Monitoring System
+# B.Tech Cryptography and Network Security (PBA 6)
+# ==============================================================================
+# This project is built entirely using the Python 3 Standard Library:
+#   - tkinter / ttk   : Graphical User Interface & Dialogs
+#   - pathlib / os    : Cross-platform file path & directory navigation
+#   - json            : Persistent structured baseline storage
+#   - struct          : 64-bit binary packing/unpacking for SHA-512 words
+#   - threading       : Non-blocking background worker execution
+#   - time / datetime : Precise timing and timestamp recording
+#   - csv             : Tabular integrity report export
+#   - unittest        : Automated test verification
+#   - hashlib         : Used EXCLUSIVELY for dual-verification testing
+#
+# No external pip dependencies are required.
+# Minimum supported version: Python 3.9+ (Tested on Python 3.13)

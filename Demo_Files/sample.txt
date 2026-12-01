@@ -1,0 +1,2 @@
+SecureWatch Sample File: sample.txt
+Extra sample document for SHA-512 verification testing.
